@@ -1,0 +1,1133 @@
+[
+		{
+			"name": "Ruang Tanjung"
+		},
+		{
+			"name": "Ruang Teratai"
+		},
+		{
+			"name": "Ruang Widuri"
+		},
+		{
+			"name": "Klinik Terpadu Laktasi"
+		},
+		{
+			"name": "Klinik Terpadu Remaja"
+		},
+		{
+			"name": "Klinik Eksekutif Gigi Anak"
+		},
+		{
+			"name": "Laboratorium Patologi Klinik"
+		},
+		{
+			"name": "Klinik False Emergency"
+		},
+		{
+			"name": "Ruang Gambir"
+		},
+		{
+			"name": "Klinik Ginekologi"
+		},
+		{
+			"name": "Klinik Umroh dan Haji Terpadu"
+		},
+		{
+			"name": "Klinik Terpadu Kontrasepsi"
+		},
+		{
+			"name": "Klinik Genetika Klinik"
+		},
+		{
+			"name": "Klinik Gigi Ortodonti"
+		},
+		{
+			"name": "Klinik Eksekutif Gigi dan Mulut Umum"
+		},
+		{
+			"name": "Klinik Eksekutif Gigi Ortodonti"
+		},
+		{
+			"name": "Klinik Eksekutif Gigi Konservasi"
+		},
+		{
+			"name": "Klinik Terpadu Intervensi Pra Natal"
+		},
+		{
+			"name": "Klinik Terpadu Edukasi Keluarga"
+		},
+		{
+			"name": "Klinik Terpadu Kembar Siam"
+		},
+		{
+			"name": "Pusat Kelainan Bawaan Lahir Terpadu/Birth Defects Integrated Center (BIDIC)"
+		},
+		{
+			"name": "Klinik Terpadu Geriatri"
+		},
+		{
+			"name": "Klinik Terpadu Perempuan Sehat (KLIPS)"
+		},
+		{
+			"name": "Klinik Vaksinasi Terpadu"
+		},
+		{
+			"name": "Unit Pendidikan dan Pelatihan"
+		},
+		{
+			"name": "Lab. Sitogenetika dan Genetika Molekular"
+		},
+		{
+			"name": "CathLab"
+		},
+		{
+			"name": "Klinik Eksekutif Gigi Periodonsia"
+		},
+		{
+			"name": "Ruang IBS - Post Anesthesia Care Unit (PACU)"
+		},
+		{
+			"name": "Ruang IBS - Pusat Diagnostik"
+		},
+		{
+			"name": "Klinik Eksekutif Gigi Penyakit Mulut"
+		},
+		{
+			"name": "Klinik Gigi Penyakit Mulut"
+		},
+		{
+			"name": "Klinik Gigi Periodonsia"
+		},
+		{
+			"name": "Klinik Gigi Prostodonsia"
+		},
+		{
+			"name": "Klinik Pinere"
+		},
+		{
+			"name": "Klinik Konseling Gizi"
+		},
+		{
+			"name": "Klinik Eksekutif Fetal Echo"
+		},
+		{
+			"name": "Poli Kebidanan Klinik Utama"
+		},
+		{
+			"name": "Poli Anak Klinik Utama"
+		},
+		{
+			"name": "Terapi Sensori Integrasi Klinik Utama"
+		},
+		{
+			"name": "Terapi Okupasi Klinik Utama"
+		},
+		{
+			"name": "Terapi Wicara Klinik Utama"
+		},
+		{
+			"name": "Fisioterapi Klinik Utama"
+		},
+		{
+			"name": "Klinik Utama Bintaro"
+		},
+		{
+			"name": "RAK"
+		},
+		{
+			"name": "Inst. Penelitian Pusat Inisiatif Sekuensing Geom dan Biomedis"
+		},
+		{
+			"name": "Okupasi Terapi"
+		},
+		{
+			"name": "Bag. Informasi & Rekam Medik"
+		},
+		{
+			"name": "Ruang Melati"
+		},
+		{
+			"name": "Klinik Eksekutif Akupuntur"
+		},
+		{
+			"name": "Gudang Farmasi non Persediaan"
+		},
+		{
+			"name": "Farmasi Edelweis"
+		},
+		{
+			"name": "Ruang Produksi Gizi"
+		},
+		{
+			"name": "Kelompok Staf Medik Anak"
+		},
+		{
+			"name": "Staf Medik Fungsional Kebidanan"
+		},
+		{
+			"name": "Kelompok Staf Medik Bedah"
+		},
+		{
+			"name": "Gudang Bagian Umum"
+		},
+		{
+			"name": "Gudang Pinjaman"
+		},
+		{
+			"name": "Depo Farmasi Amarylis"
+		},
+		{
+			"name": "CSSD"
+		},
+		{
+			"name": "Gudang Terminal Gizi"
+		},
+		{
+			"name": "Gudang Terminal Laundry & CSSD"
+		},
+		{
+			"name": "Sarana Sandang dan Sterilisasi Sentral"
+		},
+		{
+			"name": "Inst. Prasarana Dan Sarana RS"
+		},
+		{
+			"name": "Kepala Subbagian Diklat Kesehatan"
+		},
+		{
+			"name": "Kepala Subbagian Diklat Non Kesehatan"
+		},
+		{
+			"name": "Kepala Subbagian Evaluasi Anggaran"
+		},
+		{
+			"name": "Ambulan"
+		},
+		{
+			"name": "Asrama Lantai VII"
+		},
+		{
+			"name": "Rawat Jalan Anak Administrasi Ruangan"
+		},
+		{
+			"name": "Instalasi Perinatal Terpadu dan Rujukan"
+		},
+		{
+			"name": "Kelompok Staf Medik Dokter Umum"
+		},
+		{
+			"name": "Kelompok Staf Medik Gigi dan Mulut"
+		},
+		{
+			"name": "Kelompok Staf Medik Kebidanan"
+		},
+		{
+			"name": "Kelompok Staf Medik Spesialis Lain"
+		},
+		{
+			"name": "Sekretaris Dewas"
+		},
+		{
+			"name": "Rawat Jalan Ibu Administrasi Ruangan"
+		},
+		{
+			"name": "IP3RS"
+		},
+		{
+			"name": "Farmasi 1"
+		},
+		{
+			"name": "Farmasi 2"
+		},
+		{
+			"name": "Farmasi 3 OK"
+		},
+		{
+			"name": "Farmasi 4"
+		},
+		{
+			"name": "Farmasi 9"
+		},
+		{
+			"name": "FARMASI 06"
+		},
+		{
+			"name": "Farmasi Steril Rawat Inap"
+		},
+		{
+			"name": "Farmasi Non Steril"
+		},
+		{
+			"name": "Instalasi Farmasi"
+		},
+		{
+			"name": "Gudang Farmasi"
+		},
+		{
+			"name": "Bag. Umum"
+		},
+		{
+			"name": "Gudang Substansi Umum Non Persediaan"
+		},
+		{
+			"name": "Ruangan Diagnostik"
+		},
+		{
+			"name": "Laundry"
+		},
+		{
+			"name": "Rumah Tangga"
+		},
+		{
+			"name": "Bagian Sumber Daya Manusia"
+		},
+		{
+			"name": "SPI"
+		},
+		{
+			"name": "KKTK"
+		},
+		{
+			"name": "Pelatihan"
+		},
+		{
+			"name": "Gudang Expired"
+		},
+		{
+			"name": "Instalasi ICU"
+		},
+		{
+			"name": "Instalasi Piutang & Jaminan"
+		},
+		{
+			"name": "Kesehatan Lingkungan (K3KL)"
+		},
+		{
+			"name": "Kelompok Staf Medik Anestesi"
+		},
+		{
+			"name": "Asrama Lantai VI"
+		},
+		{
+			"name": "Asrama Lantai VIII"
+		},
+		{
+			"name": "Ruang Rapat Dewas"
+		},
+		{
+			"name": "Ruang Rapat Sidang A"
+		},
+		{
+			"name": "Ruang Rapat Sidang B"
+		},
+		{
+			"name": "Ruang Rapat ICU"
+		},
+		{
+			"name": "Ruang Rapat Auditorium"
+		},
+		{
+			"name": "Ruang Pemulasaraan Jenazah"
+		},
+		{
+			"name": "Kepala Bagian Pendidikan dan Penelitian"
+		},
+		{
+			"name": "Rawat Jalan Umum Administrasi Ruangan"
+		},
+		{
+			"name": "Kepala Bagian Penyusunan dan Evaluasi Anggaran"
+		},
+		{
+			"name": "Kepala Bagian Sumber Daya Manusia"
+		},
+		{
+			"name": "Kepala Bidang Keperawatan"
+		},
+		{
+			"name": "Kepala Instalasi Bedah Sentral dan RRS"
+		},
+		{
+			"name": "Kepala Instalasi Gawat Darurat"
+		},
+		{
+			"name": "Kepala Instalasi Gizi"
+		},
+		{
+			"name": "Kepala Instalasi Humas dan Pelayanan Pelanggan"
+		},
+		{
+			"name": "Inst. Pendidikan dan Pelatihan"
+		},
+		{
+			"name": "Kepala Instalasi Intensive Care Uniit"
+		},
+		{
+			"name": "Kepala Instalasi Logistik"
+		},
+		{
+			"name": "Kepala Instalasi Pemeliharaan Sarana Rumah Sakit"
+		},
+		{
+			"name": "Kepala Instalasi Piutang & Jaminan"
+		},
+		{
+			"name": "Kepala Seksi Asuhan Keperawatan"
+		},
+		{
+			"name": "Kepala Seksi Pelayanan Medik"
+		},
+		{
+			"name": "Kepala Seksi Penged. Yan Keperawatan"
+		},
+		{
+			"name": "Kepala SPI"
+		},
+		{
+			"name": "Kepala Subbagian Administrasi Kepegawaian"
+		},
+		{
+			"name": "Kepala Subbagian Akuntansi Keuangan"
+		},
+		{
+			"name": "Kepala Subbagian Akuntansi Manaj. & Verifikasi"
+		},
+		{
+			"name": "Kepala Subbagian Kesejahteraan dan Imbal Jasa"
+		},
+		{
+			"name": "Kepala Subbagian Mobilisasi dana"
+		},
+		{
+			"name": "Kepala Subbagian Pemasaran"
+		},
+		{
+			"name": "Kepala Subbagian Penyusunan Anggaran"
+		},
+		{
+			"name": "Kepala Subbagian Perbendaharaan"
+		},
+		{
+			"name": "Kepala Subbagian Perencanaan dan Evaluasi"
+		},
+		{
+			"name": "Kepala Subbagian Perlengkapan"
+		},
+		{
+			"name": "Kepala Subbagian Rumah Tangga"
+		},
+		{
+			"name": "Kepala Subbagian Tata Usaha"
+		},
+		{
+			"name": "Ketua Komite Hukum"
+		},
+		{
+			"name": "Ketua Komite Medik"
+		},
+		{
+			"name": "Ketua Komite Mutu"
+		},
+		{
+			"name": "Ketua ULP"
+		},
+		{
+			"name": "ASS/CODE"
+		},
+		{
+			"name": "BARU"
+		},
+		{
+			"name": "RISET DOKTER"
+		},
+		{
+			"name": "RAK TEBAL"
+		},
+		{
+			"name": "RAKPULMO"
+		},
+		{
+			"name": "RAK/VOL.3"
+		},
+		{
+			"name": "RAK/VOL.2"
+		},
+		{
+			"name": "BARU"
+		},
+		{
+			"name": "CETAK"
+		},
+		{
+			"name": "RAK BLM SAMPUL"
+		},
+		{
+			"name": "RAK MENINGGAL (+)"
+		},
+		{
+			"name": "RAK/VOL.3"
+		},
+		{
+			"name": "RAK/VOL.4"
+		},
+		{
+			"name": "RAK/VOL.5"
+		},
+		{
+			"name": "RAK/VOL.6"
+		},
+		{
+			"name": "RAK/VOL.7"
+		},
+		{
+			"name": "RAK/VOL.8"
+		},
+		{
+			"name": "RAK/VOL.9"
+		},
+		{
+			"name": "RAK/VOL.10"
+		},
+		{
+			"name": "Bendahara Penerimaan"
+		},
+		{
+			"name": "Bendahara Pengeluaran"
+		},
+		{
+			"name": "Instalasi Gizi"
+		},
+		{
+			"name": "Kasir"
+		},
+		{
+			"name": "Instalasi Teknologi Reproduksi Berbantu"
+		},
+		{
+			"name": "Ruang Kenanga"
+		},
+		{
+			"name": "Instalasi Pengembangan Jejaring Nasional dan Internasional"
+		},
+		{
+			"name": "Pendaftaran TPP 1"
+		},
+		{
+			"name": "Pendaftaran UGD"
+		},
+		{
+			"name": "Inst. Infokes"
+		},
+		{
+			"name": "Bag. Evaluasi Anggaran"
+		},
+		{
+			"name": "Sub Bag. Akuntansi Keuangan"
+		},
+		{
+			"name": "Poli Rehabilitasi Medik Klinik Utama"
+		},
+		{
+			"name": "Inst.  Verifikasi dan Penjamin Pasien"
+		},
+		{
+			"name": "Komite Mutu"
+		},
+		{
+			"name": "Rekam Medis"
+		},
+		{
+			"name": "GUDANG PENGHAPUSAN"
+		},
+		{
+			"name": "Bagian Perencanaan dan Evaluasi"
+		},
+		{
+			"name": "Instalasi Peristi"
+		},
+		{
+			"name": "KOMITE TENAGA KESEHATAN LAIN"
+		},
+		{
+			"name": "Sub Bag. Perlengkapan"
+		},
+		{
+			"name": "Komite Farmasi dan Terapi "
+		},
+		{
+			"name": "Amprah Barang Dialisa"
+		},
+		{
+			"name": "Farmasi Klinik Utama"
+		},
+		{
+			"name": "Komite Medik"
+		},
+		{
+			"name": "Sub Bag. Mobilisasi Dana"
+		},
+		{
+			"name": "Bagian Perbendaharaan"
+		},
+		{
+			"name": "Gudang Pemakai Laborat Terpadu"
+		},
+		{
+			"name": "Pengeluaran Barang  Konsinyasi"
+		},
+		{
+			"name": "Gudang Inst. Teknologi"
+		},
+		{
+			"name": "Unit Layanan Pengadaan (ULP)"
+		},
+		{
+			"name": "Instalasi Humas"
+		},
+		{
+			"name": "Gudang Inst.Infokes"
+		},
+		{
+			"name": "Kepala Instalasi Rawat Inap"
+		},
+		{
+			"name": "Ka Instalasi Gawat Darurat Dan ICU"
+		},
+		{
+			"name": "Inst. Piutang"
+		},
+		{
+			"name": "Sub Bagian Tata Usaha"
+		},
+		{
+			"name": "Gudang Bagian Renev"
+		},
+		{
+			"name": "Kepala Seksi Rekam Medik"
+		},
+		{
+			"name": "Ruang PPI"
+		},
+		{
+			"name": "Sub. Substansi RT dan Bagian Perlengkapan"
+		},
+		{
+			"name": "Pejabat Pembuat Komitmen (PPK)"
+		},
+		{
+			"name": "Panitia Penerima Hasil Pekerjaan (PPHP)"
+		},
+		{
+			"name": "Komite Etik dan Hukum"
+		},
+		{
+			"name": "Instalasi Promosi Kesehatan RS dan Pemasaran"
+		},
+		{
+			"name": "Pengelola Urusan Pajak"
+		},
+		{
+			"name": "Sekretaris Direktur Medik Keperawatan"
+		},
+		{
+			"name": "Komite Keperawatan"
+		},
+		{
+			"name": "Bidang Medik"
+		},
+		{
+			"name": "Bidang Keperawatan"
+		},
+		{
+			"name": "Inst Perawatan Jenazah"
+		},
+		{
+			"name": "Direktur SDM dan Pendidikan"
+		},
+		{
+			"name": "Bidang Pelayanan Penunjang"
+		},
+		{
+			"name": "Instalasi Rawat Jalan Reguler"
+		},
+		{
+			"name": "Klinik Gigi dan Mulut Umum"
+		},
+		{
+			"name": "Psikologi"
+		},
+		{
+			"name": "Klinik Terpadu Laboratorium Gigi"
+		},
+		{
+			"name": "Poliklinik Terpadu Anak Sehat (POTAS)"
+		},
+		{
+			"name": "Fisiotherapi"
+		},
+		{
+			"name": "Kulit dan Kelamin"
+		},
+		{
+			"name": "Klinik Teknologi Reproduksi Berbantu (TRB)"
+		},
+		{
+			"name": "Klinik Rehabilitasi Medik"
+		},
+		{
+			"name": "Bedah"
+		},
+		{
+			"name": "Radiologi"
+		},
+		{
+			"name": "Laboratorium Patologi Anatomi"
+		},
+		{
+			"name": "Bank Darah"
+		},
+		{
+			"name": "Ruang Bedah Sentral ( OK )"
+		},
+		{
+			"name": "Ruang Mawar"
+		},
+		{
+			"name": "Ruang Anggrek"
+		},
+		{
+			"name": "Ruang Cempaka"
+		},
+		{
+			"name": "Klinik Eksekutif Multidisiplin"
+		},
+		{
+			"name": "Gudang Alat Medik"
+		},
+		{
+			"name": "ICU - Ruang Wijaya Kusuma"
+		},
+		{
+			"name": "Residu"
+		},
+		{
+			"name": "Ruang Kemuning"
+		},
+		{
+			"name": "Ruang Seruni"
+		},
+		{
+			"name": "Gawat Darurat(Emergency)"
+		},
+		{
+			"name": "Gudang Non Aktif"
+		},
+		{
+			"name": "VK HDU"
+		},
+		{
+			"name": "Instalasi Rawat Inap"
+		},
+		{
+			"name": "RRS Emergency"
+		},
+		{
+			"name": "Ruang Kamar Bersalin ( VK )"
+		},
+		{
+			"name": "Kepala Instalasi Sarana Sandang & Sterilisasi Sentral"
+		},
+		{
+			"name": "Ruang Isolasi BMT"
+		},
+		{
+			"name": "Kemuning Transisi"
+		},
+		{
+			"name": "RRS High Care"
+		},
+		{
+			"name": "Ruang Rawat Sehari ( RRS ) Bedah"
+		},
+		{
+			"name": "Klinik Eksekutif Kardiologi Dewasa"
+		},
+		{
+			"name": "Ruangan Residu"
+		},
+		{
+			"name": "Sunday Clinic Andrologi"
+		},
+		{
+			"name": "Sunday Clinic Gigi Anak"
+		},
+		{
+			"name": "Sunday Clinic Gigi Ortodonti"
+		},
+		{
+			"name": "Sunday Clinic Gigi dan Mulut Umum"
+		},
+		{
+			"name": "Ruangan Donasi / Hibah"
+		},
+		{
+			"name": "Edelweiss - Andrologi"
+		},
+		{
+			"name": "Amarylis - Kulit Estetika"
+		},
+		{
+			"name": "Unit Fungsional Pendidikan"
+		},
+		{
+			"name": "Edelweiss - Dental Care"
+		},
+		{
+			"name": "Neurologi Dewasa"
+		},
+		{
+			"name": "Homecare"
+		},
+		{
+			"name": "Tim Kerja Penelitian"
+		},
+		{
+			"name": "Instalasi Sistem Informasi Manajemen Rumah Sakit"
+		},
+		{
+			"name": "Ruangan Sistem Informasi Manajemen Rumah Sakit"
+		},
+		{
+			"name": "Amarylis - Mental Health Check Up (MHCU)"
+		},
+		{
+			"name": "Amarylis - Psikiatri"
+		},
+		{
+			"name": "Amarylis - Fetomaternal"
+		},
+		{
+			"name": "Jantung dan Pembuluh Darah"
+		},
+		{
+			"name": "Ruangan Sekretaris"
+		},
+		{
+			"name": "Andrologi"
+		},
+		{
+			"name": "Direktur Umum & Operasional"
+		},
+		{
+			"name": "Kedokteran Jiwa"
+		},
+		{
+			"name": "Tim PPRA"
+		},
+		{
+			"name": "Gd. Pemakai Gas Medis & Solar"
+		},
+		{
+			"name": "Bedah Digestif Anak"
+		},
+		{
+			"name": "Komite Keperawatan & Tenaga Kesehatan Lain"
+		},
+		{
+			"name": "Komite Etik Penelitian Kesehatan"
+		},
+		{
+			"name": "Klinik Melati (TRB) Konsultasi & USG"
+		},
+		{
+			"name": "Klinik Melati (TRB) Tindakan"
+		},
+		{
+			"name": "Karyawan"
+		},
+		{
+			"name": "Nefrologi dan Dialisis Anak"
+		},
+		{
+			"name": "Obgyn"
+		},
+		{
+			"name": "Kardiologi Anak"
+		},
+		{
+			"name": "Bedah Saraf"
+		},
+		{
+			"name": "Terpadu - Human Immunodeficiency Virus (HIV)"
+		},
+		{
+			"name": "Fetomaternal"
+		},
+		{
+			"name": "Endokrinologi Reproduksi"
+		},
+		{
+			"name": "Tumbuh Kembang dan Pediatri Sosial"
+		},
+		{
+			"name": "Neurologi Anak"
+		},
+		{
+			"name": "Amarylis - Konseling Genetik"
+		},
+		{
+			"name": "Perioperatif & Manajemen Nyeri"
+		},
+		{
+			"name": "Respirologi Anak"
+		},
+		{
+			"name": "Nutrisi dan Penyakit Metabolik Anak"
+		},
+		{
+			"name": "Gastro Hepatologi Anak"
+		},
+		{
+			"name": "Neonatologi"
+		},
+		{
+			"name": "Gigi Bedah Mulut dan Maksilofasial"
+		},
+		{
+			"name": "Edelweiss - Obstetri dan Ginekologi"
+		},
+		{
+			"name": "Edelweiss - Bedah Saraf"
+		},
+		{
+			"name": "Edelweiss - Bedah Urologi"
+		},
+		{
+			"name": "Edelweiss - Perioperatif dan Manajemen Nyeri"
+		},
+		{
+			"name": "Amarylis - Mata"
+		},
+		{
+			"name": "Amarylis - Kulit dan Kelamin"
+		},
+		{
+			"name": "Edelweiss - Penyakit Dalam"
+		},
+		{
+			"name": "Edelweiss - Bedah Anak"
+		},
+		{
+			"name": "Amarylis - Bedah Plastik"
+		},
+		{
+			"name": "Edelweiss - Bedah Ortopedi"
+		},
+		{
+			"name": "Edelweiss - Bedah"
+		},
+		{
+			"name": "Edelweiss - Anak"
+		},
+		{
+			"name": "Amarylis - Telinga Hidung Tenggorok & Kepala Leher"
+		},
+		{
+			"name": "Terpadu - Dialisis"
+		},
+		{
+			"name": "Obstetri Ginekologi Sosial"
+		},
+		{
+			"name": "Onkologi Ginekologi"
+		},
+		{
+			"name": "Uroginekologi dan Rekonstruksi"
+		},
+		{
+			"name": "Farmakologi Klinik"
+		},
+		{
+			"name": "Gigi Anak"
+		},
+		{
+			"name": "Gigi Konservasi"
+		},
+		{
+			"name": "Gizi Klinik"
+		},
+		{
+			"name": "Amarylis - Gizi Klinik"
+		},
+		{
+			"name": "Edelweiss - Farmakologi Klinik"
+		},
+		{
+			"name": "Terpadu - Tuberculosis Directly Observed Treatment Short-Course (TB DOTS)"
+		},
+		{
+			"name": "Gigi Karyawan"
+		},
+		{
+			"name": "Bedah Thorax & Kardiovaskular"
+		},
+		{
+			"name": "Edelweiss - Bedah Thorax & Kardiovaskular"
+		},
+		{
+			"name": "Amarylis - POTAS (Poliklinik Terpadu Anak Sehat)"
+		},
+		{
+			"name": "Amarylis - Vaksinasi Dewasa dan Travel Clinic"
+		},
+		{
+			"name": "Amarylis - Laktasi"
+		},
+		{
+			"name": "Amarylis - Gigi Estetika"
+		},
+		{
+			"name": "Amarylis - Fitness and Wellness Center"
+		},
+		{
+			"name": "Amarylis - Medical Check Up (MCU)"
+		},
+		{
+			"name": "Amarylis - Baby Spa"
+		},
+		{
+			"name": "Amarylis - Uroginekologi"
+		},
+		{
+			"name": "Amarylis - Akupuntur"
+		},
+		{
+			"name": "Amarylis - Psikologi"
+		},
+		{
+			"name": "Amarylis - Bedah Estetika"
+		},
+		{
+			"name": "Amarylis - Prenatal Yoga dan Antenatal Class"
+		},
+		{
+			"name": "Infeksi dan Penyakit Tropik Anak"
+		},
+		{
+			"name": "Bedah Urologi"
+		},
+		{
+			"name": "Mata"
+		},
+		{
+			"name": "Telinga Hidung Tenggorok & Kepala Leher"
+		},
+		{
+			"name": "Penyakit Dalam"
+		},
+		{
+			"name": "Bedah Anak"
+		},
+		{
+			"name": "Bedah Plastik"
+		},
+		{
+			"name": "Ortopedi"
+		},
+		{
+			"name": "Anak"
+		},
+		{
+			"name": "Terpadu - Celah Bibir & Langit-langit/Cleft Labio Palatoschiziz (CLP)"
+		},
+		{
+			"name": "Alergi Imunologi Anak"
+		},
+		{
+			"name": "Hematologi-Onkologi Anak"
+		},
+		{
+			"name": "Departemen Bedah"
+		},
+		{
+			"name": "Departemen Medik"
+		},
+		{
+			"name": "Departemen Obstetri dan Ginekologi"
+		},
+		{
+			"name": "Departemen Pediatri"
+		},
+		{
+			"name": "Klinik Eksekutif Gigi Bedah Mulut dan Maksilofasial"
+		},
+		{
+			"name": "Klinik Eksekutif Gigi Prostodonsia"
+		},
+		{
+			"name": "Klinik Eksekutif Rehabilitasi Medik"
+		},
+		{
+			"name": "Belum Pilih Ruangan"
+		},
+		{
+			"name": "Edelweiss - Perawatan Luka dan Stoma"
+		},
+		{
+			"name": "Edelweiss - Celah Bibir & Langit-langit/Cleft Labio Palatoschiziz (CLP)"
+		},
+		{
+			"name": "Amarylis - Epilepsi Terpadu"
+		},
+		{
+			"name": "Amarylis - Gangguan Makan"
+		},
+		{
+			"name": "Amarylis - Ortopedi Anak & Sport Injury"
+		},
+		{
+			"name": "Amarylis - Remaja"
+		},
+		{
+			"name": "Edelweiss - Human Immunodeficiency Virus (HIV)"
+		},
+		{
+			"name": "Edelweiss - Tuberculosis Directly Observed Treatment Short-Course (TB DOTS)"
+		},
+		{
+			"name": "Amarylis - Alergi Makanan"
+		},
+		{
+			"name": "Amarylis - Asma"
+		},
+		{
+			"name": "Amarylis - Endometriosis"
+		},
+		{
+			"name": "Sunday Clinic Obstetri dan Ginekologi "
+		},
+		{
+			"name": "Sunday Clinic Anak"
+		},
+		{
+			"name": "Sunday Clinic Spesialis Konservasi Gigi"
+		},
+		{
+			"name": "Sunday Clinic Penyakit Dalam"
+		},
+		{
+			"name": "Telekonsultasi"
+		},
+		{
+			"name": "Endokrinologi Anak"
+		},
+		{
+			"name": "Amarylis - Neurologi"
+		},
+		{
+			"name": "Koordinator Proyek"
+		},
+		{
+			"name": "Sekretariat PIU"
+		}
+]

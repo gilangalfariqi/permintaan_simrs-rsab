@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    container_name: permintaan_simrs-rsab
+    working_dir: /var/www
+    volumes:
+      - ./:/var/www
+    ports:
+      - "8010:8010"
+    command: php artisan serve --host=0.0.0.0 --port=8010
+
